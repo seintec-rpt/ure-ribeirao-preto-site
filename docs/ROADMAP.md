@@ -29,7 +29,8 @@
 - Manual de preparação e gravação implementado em `/escola-sp-conecta-2027/gravar-video`, com requisitos normativos, dicas práticas, roteiro, preparação do ambiente e seletor acessível de quatro ferramentas.
 - Tutoriais técnicos utilizam instruções gerais e links oficiais para Câmera do Windows, OBS Studio e Microsoft Teams; não incluem capturas de tela inventadas.
 - Manual de publicação no YouTube implementado com fluxos separados para computador e celular, seleção de visibilidade, alerta para Não listado, teste do link, referências oficiais e encaminhamento para a SED.
-- Mantido placeholder para futuro vídeo tutorial da URE, sem iframe ou URL não confirmada.
+- Incorporado o tutorial em vídeo do preenchimento do perfil na subpágina `/escola-sp-conecta-2027/perfil`, com player HTML5 nativo e pendência de legendas/transcrição.
+
 ## Em andamento
 
 - Área EEC na rota `/eec`, com cinco rotas-placeholder por área do conhecimento.

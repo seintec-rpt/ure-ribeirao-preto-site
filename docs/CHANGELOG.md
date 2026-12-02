@@ -52,7 +52,8 @@
 - Substituido o placeholder da subpagina `/escola-sp-conecta-2027/publicar-youtube` por tutorial orientativo com etapas tipadas para computador e celular.
 - Adicionadas comparacao entre visibilidades, destaque normativo para `Nao listado`, teste do link e encaminhamento para a pagina de envio na SED.
 - Incluidas referencias oficiais para Conta Google, criacao de canal, YouTube Studio, envio de videos e privacidade.
-- Mantido o espaco reservado para futuro video institucional da URE sem iframe ou URL inventada.
+- Incorporado o tutorial institucional de preenchimento do perfil na subpágina `/escola-sp-conecta-2027/perfil`, com player HTML5 nativo e pendência de legendas/transcrição.
+
 ## Inicial
 
 - Criação da base inicial do projeto institucional complementar.

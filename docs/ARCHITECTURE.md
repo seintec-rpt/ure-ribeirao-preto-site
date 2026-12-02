@@ -30,7 +30,8 @@ A identidade visual é escopada em `.escola-sp-theme` dentro de `src/app/globals
 
 `EscolaSpConectaVideoSection.tsx` permanece como Server Component e reutiliza os dados normativos da Portaria. As orientacoes praticas e os quatro tutoriais ficam tipados em `src/data/escolaSpConecta.ts`. `VideoToolSelector.tsx` e o unico limite client-side da secao: ele controla apenas a ferramenta selecionada, sem persistencia, API ou dependencia adicional. As referencias tecnicas apontam para a documentacao oficial da Microsoft e do OBS.
 
-`EscolaSpConectaYouTubeSection.tsx` reutiliza o requisito normativo do YouTube e separa as instrucoes tecnicas em `youtubeTutorialModes`, `youtubePrivacyOptions` e `youtubeOfficialResources`. `YouTubeTutorialSelector.tsx` controla somente o dispositivo e a etapa atualmente exibida, mantendo os dados no navegador sem receber ou armazenar links pessoais. O bloco de video tutorial permanece como placeholder sem iframe ou URL inventada.
+`EscolaSpConectaYouTubeSection.tsx` reutiliza o requisito normativo do YouTube e separa as instrucoes tecnicas em `youtubeTutorialModes`, `youtubePrivacyOptions` e `youtubeOfficialResources`. `YouTubeTutorialSelector.tsx` controla somente o dispositivo e a etapa atualmente exibida, mantendo os dados no navegador sem receber ou armazenar links pessoais. O tutorial institucional de preenchimento do perfil fica em `EscolaSpConectaProfileSection.tsx`, com player HTML5 nativo e arquivo estático em `public/videos/tutorial-sp-conecta.mp4`.
+
 ## Produção
 
 A aplicação está publicada pela Vercel, com deploy integrado ao repositório GitHub:
